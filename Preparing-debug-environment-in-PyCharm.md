@@ -49,3 +49,46 @@ We assuming that you have installed Development environment setup for osf.io acc
         * In `Remote Path` enter `/code`
         * Click `OK`
       * Click `OK`
+
+## Running Waterbutler from local code
+
+* Make sure you have in file `docker-compose.override.yml` from osf.io project main directory uncommented section:
+
+        wb:
+          volumes:
+            - ../waterbutler:/code
+      
+        wb_worker:
+          volumes:
+            - ../waterbutler:/code
+      
+        wb_requirements:
+          volumes:
+            - ../waterbutler:/code
+
+* Go to osf.io project main directory:
+
+      $ cd path/to/osf.io
+
+* Run container configured to install various requirements for waterbutler:
+
+      $ docker-compose up wb_requirements
+
+Now osf.io will use waterbutler from your local code instead docker image.
+
+## Debuging Waterbutler in PyCharm
+
+* Make sure you have in file `.docker.compose.wb.env` from osf.io main directory uncommented line:
+
+      REMOTE_DEBUG=192.168.168.167:15000
+
+* Run debug in PyCharm
+
+* Recreate Waterbutler container:
+
+      $ docker-compose up -d --force-recreate wb
+
+  Now you should see in Pycharm console that PyCharm is connected:
+
+      Waiting for process connection...
+      Connected to pydev debugger (build 191.7141.48)
