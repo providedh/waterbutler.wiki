@@ -41,7 +41,7 @@ We assuming that you have installed Development environment setup for osf.io acc
 
 * Add debug configuration:
   * In upper-right part of the PyCharm click `Add Configuration...`
-    * Click `+` in top-left corner → `Docker` → `Python Remote Debug`
+    * Click `+` in top-left corner →  `Python Remote Debug`
     * In `Port` field enter `15000`
     * Click on folder icon in `Path mappings` section
       * On the right side click `+`
