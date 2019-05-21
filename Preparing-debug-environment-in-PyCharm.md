@@ -2,6 +2,14 @@ With this configuration you will use environment inside Docker instead Python vi
 
 We assuming that you have installed Development environment setup for osf.io according to article: https://github.com/providedh/osf.io/wiki/Development-environment-setup-on-Ubuntu-Linux
 
+## Setting up Waterbitler project files
+
+* In osf.io settings assumed that Waterbutler project directory is located next to osf.io project directory. Go to directory above osf.io project and clone waterbutler repository there:
+
+      $ cd path/to/osf.io
+      $ cd ..
+      $ git clone https://github.com/providedh/waterbutler.git
+
 ## Preparing debug environment in PyCharm
 
 * Install PyCharm Professional via snap:
