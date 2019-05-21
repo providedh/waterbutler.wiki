@@ -29,7 +29,7 @@ We assuming that you have installed Development environment setup for osf.io acc
           * In `Name` field enter _Docker_
           * Select `Unix socket`
           * Click `OK`
-        * In `Configuration file(s)` seiction vlick _Browse_ icon
+        * In `Configuration file(s)` seiction click _Browse_ icon
           * On the right side click `+`
             * Select `docker-compose.yml` and `docker-compose.oberride.yml` from osf.io project main directory
             * Click `OK`
